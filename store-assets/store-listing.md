@@ -155,7 +155,7 @@ If a future version changes any of the above, this policy will be updated before
 
 **Contact**
 
-Questions or issues: https://github.com/prakashsewani/episode-roulette/issues
+Questions or issues: https://github.com/EpisodeRoulette/extension/issues
 
 Because the extension operates entirely on the page you are already viewing and stores nothing, no privacy policy page is strictly required, but this text is provided for transparency and for the store's policy URL field.
 
