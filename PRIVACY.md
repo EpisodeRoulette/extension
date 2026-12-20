@@ -75,4 +75,4 @@ If a future version changes any of the above, this policy will be updated before
 
 Report a problem from inside the extension, or directly at <https://episode-roulette.prakashsewani.com/report>.
 
-Questions or issues: <https://github.com/PrakashSewani/episode-roulette/issues>
+Questions or issues: <https://github.com/EpisodeRoulette/extension/issues>
